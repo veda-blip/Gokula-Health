@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ @license
+  ~ SPDX-License-Identifier: Apache-2.0
+  -->
+<resources>
+    <style name="Theme.GokulaHealth" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

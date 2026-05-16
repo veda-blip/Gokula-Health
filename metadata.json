@@ -1,0 +1,8 @@
+{
+  "name": "Gokula-Health",
+  "description": "Digital livestock health card for cattle management, milk yield tracking, and vaccination scheduling.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
